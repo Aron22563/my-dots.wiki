@@ -10,7 +10,7 @@ Our version-control: `git`
 Our taskbar: `waybar`  
 
 # Build system 
-These might be added optionally through ansible later on: `uwsm`, `cmake`, `gdb`, `grim`, `slurp`, `hyprsunset`, `eza`
+These might be added optionally through ansible later on: `uwsm`, `cmake`, `gdb`, `grim`, `slurp`, `hyprsunset`, `eza`, ẁl-copy`
 
 
 
