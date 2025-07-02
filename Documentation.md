@@ -9,7 +9,7 @@ Our version-control: `git`
 Our taskbar: `waybar`  
 
 # Build system 
-These might be added optionally through ansible later on: `CMake`, `GDB`
+These might be added optionally through ansible later on: `uwsm`, `CMake`, `GDB`
 
 
 
