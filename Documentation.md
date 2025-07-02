@@ -1,1 +1,16 @@
-Hello this will be for documentation, not filled yet, sorry!
+# install.sh
+This is the main setup script of the dotfiles. It is written in Bash which is a shell many people use. I do not plan to make this script run on other shells yet, check out the [Roadmap](https://github.com/Aron22563/my-dots/wiki/Roadmap) for what is planned at the moment!
+
+# Programs
+Our shell: `bash`  
+Our terminal-emulator: `kitty`  
+Our text-editor: `vim`  
+Our version-control: `git`  
+Our taskbar: `waybar`  
+
+
+
+
+
+
+
