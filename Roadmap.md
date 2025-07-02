@@ -1,8 +1,8 @@
-## Plans
+## Current
 - Write basic install.sh script 
 - Push program configurations to repo 
 
-### Later: 
+## Planned 
 - Add wiki page for the installation script.
 - Add wiki pages for each app configuration.
 
