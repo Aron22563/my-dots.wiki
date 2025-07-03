@@ -1,10 +1,22 @@
 ## Current
-- Write basic install.sh script 
-- Push program configurations to repo 
+Program configurations in the repository:   
+**Finished for now**:  
+1. `bash`
+2. `git`
+
+**Not yet**: 
+- `hyprland`
+- `kitty`
+- `vim`
+- `waybar`
+ 
 
 ## Planned 
 - Add wiki page for the installation script.
 - Add wiki pages for each app configuration.
+
+## Finished
+- First version install script 
 
 ## Ideas 
 - Implement CI/ CD pipeline 
