@@ -3,17 +3,13 @@ Program configurations in the repository:
 **Finished for now**:  
 1. `bash`
 2. `git`
-
-**Not yet**: 
-- `hyprland`
-- `kitty`
-- `vim`
-
- 
+3. `hyprland`
+4. `vim`
+5. `kitty`
 
 ## Planned 
 - Add wiki page for the installation script.
-- Add wiki pages for each app configuration.
+- Add wiki pages for each app configuration. (esp. vimsence plugin explanation/ setup)
 
 ## Finished
 - First version install script 
