@@ -8,7 +8,7 @@ Program configurations in the repository:
 - `hyprland`
 - `kitty`
 - `vim`
-- `waybar`
+
  
 
 ## Planned 
