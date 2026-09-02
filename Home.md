@@ -12,6 +12,10 @@ cd my-dots/
 > [!Warning]
 There is very little content in the docs right now.
 
+> [!WARNING]
+The installation script is not of high quality and also not well maintained (I have not used it in a while). If you dont really know whats happening copy the files manually instead.
+
 I am still in the very early stages of making my configurations portable for multiple devices so the focus will mainly lie within the files themselves rather than in the Wiki. Nevertheless if you feel like reading whats there, enjoy :) 
 
-I plan to put the installation of packages into another project: [dotcop](https://www.github.com/Aron22563/dotcop) a configuration file manager. The install script is pretty bad. If you dont really know whats happening copy the files manually instead.
+My configuration package manager is slowly taking shape: [dotcop](https://www.github.com/Aron22563/dotcop). There is already a migration branch to install the files with the dedicated package manager: [dotcop-migration](https://github.com/Aron22563/my-dots/tree/dotcop-migration).
+
